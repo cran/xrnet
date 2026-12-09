@@ -1,7 +1,7 @@
 Package: xrnet
 Type: Package
 Title: Hierarchical Regularized Regression
-Version: 1.0.1
+Version: 1.0.2
 Authors@R: c(
   person("Garrett", "Weaver", email = "gweaverdev@icloud.com", role = c("aut", "cre"), comment = c(ORCID = "0000-0002-9918-8386")),
   person("Dixin", "Shen", email = "dixinshe@usc.edu", role = c("aut")),
@@ -16,18 +16,18 @@ Description: Fits hierarchical regularized regression models
 License: GPL-2
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.3.1
+RoxygenNote: 7.3.3
 Suggests: knitr, rmarkdown, testthat, Matrix, doParallel
 LinkingTo: Rcpp, RcppEigen, BH, bigmemory
 Imports: Rcpp (>= 0.12.19), foreach, bigmemory, methods
 Depends: R (>= 4.0)
 BugReports: https://github.com/USCbiostats/xrnet/issues
 NeedsCompilation: yes
-Packaged: 2025-12-17 08:43:45 UTC; garrett.weaver
+Packaged: 2026-12-09 05:35:23 UTC; garrett.weaver
 Author: Garrett Weaver [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-9918-8386>),
   Dixin Shen [aut],
   Juan Pablo Lewinger [ctb, ths]
 Maintainer: Garrett Weaver <gweaverdev@icloud.com>
 Repository: CRAN
-Date/Publication: 2025-12-18 06:10:02 UTC
+Date/Publication: 2026-12-09 10:10:02 UTC
